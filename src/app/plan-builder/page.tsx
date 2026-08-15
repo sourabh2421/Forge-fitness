@@ -141,7 +141,7 @@ export default function PlanBuilderPage() {
   const barbellProgressWeight = 20 + (currentStep - 1) * 20;
 
   return (
-    <main className="min-h-screen bg-[#101215] text-[#F2EFE9] pt-8 pb-20 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+    <main className="min-h-screen bg-[#101215] text-[#F2EFE9] pt-14 sm:pt-20 md:pt-24 pb-20 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
       {/* Background Ambience */}
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-[#FF5A1F]/5 rounded-full blur-3xl pointer-events-none" />
 
