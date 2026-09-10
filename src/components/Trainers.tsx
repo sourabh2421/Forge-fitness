@@ -99,7 +99,7 @@ export function Trainers() {
               COACHES WHO <span className="text-[#FF5A1F]">LIFT BESIDE YOU</span>
             </h1>
             <p className="font-body text-base text-[#9DA3AC] mt-2 max-w-xl">
-              No junior interns holding clipboards. Every Forge coach holds elite certifications, active competitive credentials, and deep platform experience.
+              No junior interns holding clipboards. Every One Country Fitness coach holds elite certifications, active competitive credentials, and deep platform experience.
             </p>
           </div>
 

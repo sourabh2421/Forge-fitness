@@ -17,46 +17,46 @@ export function WhyFitness({ isTeaser = false }: WhyFitnessProps) {
 
   const pillars = [
     {
-      id: "physical",
-      statLabel: "ADDED HEALTHSPAN",
-      statDisplay: "+9 YRS",
-      title: "Skeletal & Metabolic Longevity",
+      id: "equipment",
+      statLabel: "EQUIPMENT RANGE",
+      statDisplay: "WIDE",
+      title: "Modern Equipment & Clean Facility",
       icon: HeartPulse,
       accentColor: "#FF5A1F",
       points: [
-        "Progressive barbell loading increases bone mineral density, reversing age-related osteopenia.",
-        "Preserves metabolic health and insulin sensitivity through lean skeletal muscle mass retention.",
-        "Compound multi-joint movements maintain pain-free mobility across your entire lifespan.",
+        "A wide variety of free weights and cardio machines ensure there's always something to work with, regardless of your fitness level.",
+        "The facility is consistently clean, well-maintained, and organised — creating an environment where you can focus entirely on your workout.",
+        "Regular equipment maintenance and a welcoming layout make every session productive and enjoyable.",
       ],
-      citation: "Source: British Journal of Sports Medicine",
+      citation: "Rated by members: Cleanliness & Equipment Variety",
     },
     {
-      id: "mental",
-      statLabel: "CORTISOL & STRESS",
-      statDisplay: "-27%",
-      title: "Neurological Resilience & Focus",
+      id: "classes",
+      statLabel: "GROUP CLASSES",
+      statDisplay: "4+",
+      title: "Group Classes for Every Interest",
       icon: Brain,
       accentColor: "#3B82F6",
       points: [
-        "Heavy lifting demands total present focus, shutting down cognitive fatigue and work anxiety.",
-        "Clinical trials show 27% reduction in baseline stress within 8 weeks of barbell work.",
-        "Increases deep delta-wave sleep cycles, restoring daytime mental clarity.",
+        "Energetic Yoga, Zumba, Bhangra, and functional training sessions led by enthusiastic instructors who make every class worth showing up to.",
+        "Group classes keep motivation high and add variety to your routine — whether you're a beginner or a regular.",
+        "Dietician support is available to complement your training with a personalised nutrition plan.",
       ],
-      citation: "Source: JAMA Psychiatry Meta-Analysis",
+      citation: "Members love: Group Classes & Dietician Support",
     },
     {
-      id: "community",
-      statLabel: "MULTI-YEAR ADHERENCE",
-      statDisplay: "3.4x",
-      title: "Culture & True Accountability",
+      id: "trainers",
+      statLabel: "TRAINER QUALITY",
+      statDisplay: "TOP",
+      title: "Knowledgeable, Supportive Trainers",
       icon: Users,
       accentColor: "#EAB308",
       points: [
-        "Commercial fitness fails because isolation breeds excuses. Here, coaches and peers know your numbers.",
-        "Athletes training in cohesive environments maintain 3.4x longer consistency than solo gym-goers.",
-        "Zero ego-lifting: beginners and competitive lifters share identical platform respect.",
+        "Trainers at One Country Fitness are attentive, approachable, and focused on teaching correct form and technique — not just counting reps.",
+        "Whether you're just starting out or pushing past a plateau, the staff genuinely invest in your progress and keep you on track.",
+        "The motivating atmosphere at the gym is a direct reflection of the positivity and professionalism of its coaches and staff.",
       ],
-      citation: "Source: Journal of Strength & Conditioning",
+      citation: "Members praise: Trainer Guidance & Positive Atmosphere",
     },
   ];
 
@@ -68,37 +68,20 @@ export function WhyFitness({ isTeaser = false }: WhyFitnessProps) {
     ).matches;
 
     if (prefersReducedMotion) {
-      if (num1Ref.current) num1Ref.current.innerText = "+9 YRS";
-      if (num2Ref.current) num2Ref.current.innerText = "-27%";
-      if (num3Ref.current) num3Ref.current.innerText = "3.4x";
+      if (num1Ref.current) num1Ref.current.innerText = "WIDE";
+      if (num2Ref.current) num2Ref.current.innerText = "4+";
+      if (num3Ref.current) num3Ref.current.innerText = "TOP";
       return;
     }
 
     const ctx = gsap.context(() => {
-      const statsObj = { v1: 0, v2: 0, v3: 0 };
-
       ScrollTrigger.create({
         trigger: sectionRef.current,
         start: "top 70%",
         onEnter: () => {
-          gsap.to(statsObj, {
-            v1: 9,
-            v2: 27,
-            v3: 3.4,
-            duration: 1.8,
-            ease: "power2.out",
-            onUpdate: () => {
-              if (num1Ref.current) {
-                num1Ref.current.innerText = `+${Math.floor(statsObj.v1)} YRS`;
-              }
-              if (num2Ref.current) {
-                num2Ref.current.innerText = `-${Math.floor(statsObj.v2)}%`;
-              }
-              if (num3Ref.current) {
-                num3Ref.current.innerText = `${statsObj.v3.toFixed(1)}x`;
-              }
-            },
-          });
+          if (num1Ref.current) num1Ref.current.innerText = "WIDE";
+          if (num2Ref.current) num2Ref.current.innerText = "4+";
+          if (num3Ref.current) num3Ref.current.innerText = "TOP";
         },
       });
 
@@ -135,15 +118,15 @@ export function WhyFitness({ isTeaser = false }: WhyFitnessProps) {
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 bg-[#22252B] border border-[#373C44] rounded-[2px] mb-4">
             <Activity className="w-4 h-4 text-[#FF5A1F]" />
             <span className="font-mono text-xs uppercase tracking-widest text-[#FF5A1F] font-bold">
-              THE HARD SCIENCE
+              WHY ONE COUNTRY FITNESS
             </span>
           </div>
 
           <h2 className="font-display font-black text-4xl sm:text-5xl md:text-6xl uppercase tracking-tight text-[#F2EFE9] mb-4">
-            WHY HEAVY TRAINING <span className="text-[#FF5A1F]">MATTERS</span>
+            WHAT MAKES US <span className="text-[#FF5A1F]">DIFFERENT</span>
           </h2>
           <p className="font-body text-base sm:text-lg text-[#9DA3AC] leading-relaxed">
-            We do not sell quick fixes or 15-minute fads. We coach biological reality: your body adapts specifically to the demands placed upon it.
+            From world-class equipment to energising group classes and genuinely supportive trainers — here’s what our members love most about training at One Country Fitness.
           </p>
         </div>
 
@@ -159,7 +142,7 @@ export function WhyFitness({ isTeaser = false }: WhyFitnessProps) {
                 ref={num1Ref}
                 className="font-mono font-black text-5xl sm:text-6xl lg:text-7xl text-[#FF5A1F] tracking-tighter ember-text-glow leading-none mb-3"
               >
-                +9 YRS
+                WIDE
               </div>
               <div className="text-xs font-mono text-[#6B7178] border-t border-[#2D3139] pt-2.5">
                 {pillars[0].citation}
@@ -193,7 +176,7 @@ export function WhyFitness({ isTeaser = false }: WhyFitnessProps) {
                 ref={num2Ref}
                 className="font-mono font-black text-5xl sm:text-6xl lg:text-7xl text-[#F2EFE9] tracking-tighter leading-none mb-3"
               >
-                -27%
+                4+
               </div>
               <div className="text-xs font-mono text-[#6B7178] border-t border-[#2D3139] pt-2.5">
                 {pillars[1].citation}
@@ -227,7 +210,7 @@ export function WhyFitness({ isTeaser = false }: WhyFitnessProps) {
                 ref={num3Ref}
                 className="font-mono font-black text-5xl sm:text-6xl lg:text-7xl text-[#EAB308] tracking-tighter leading-none mb-3"
               >
-                3.4x
+                TOP
               </div>
               <div className="text-xs font-mono text-[#6B7178] border-t border-[#2D3139] pt-2.5">
                 {pillars[2].citation}

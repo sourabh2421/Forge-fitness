@@ -19,20 +19,20 @@ export function Footer() {
                 <Flame className="w-4 h-4 text-[#FF5A1F]" />
               </div>
               <span className="font-display font-black text-2xl tracking-wider text-[#F2EFE9]">
-                FORGE <span className="text-[#FF5A1F]">FITNESS</span> CO.
+                ONE <span className="text-[#FF5A1F]">COUNTRY</span> FITNESS
               </span>
             </Link>
 
             <p className="font-body text-xs sm:text-sm text-[#B8B2A7] leading-relaxed max-w-sm">
-              An industrial strength training institution dedicated to raw iron, calibrated steel, and biological truth. Strength is forged through progressive overload and uncompromising discipline.
+              A premium fitness community in the heart of Vasundhara, Ghaziabad — offering modern equipment, energising group classes, dietician support, and trainers who genuinely care about your progress.
             </p>
 
             <div className="flex items-center gap-3 text-xs font-mono text-[#6B7178] pt-2">
-              <span className="text-[#FF5A1F]">EST. 2016</span>
+              <span className="text-[#FF5A1F]">4.8★</span>
               <span>•</span>
-              <span>GURUGRAM NCR</span>
+              <span>608 GOOGLE REVIEWS</span>
               <span>•</span>
-              <span>8,000 SQ FT</span>
+              <span>VASUNDHARA, GZB</span>
             </div>
           </div>
 
@@ -88,16 +88,13 @@ export function Footer() {
             </h4>
             <ul className="space-y-2 text-xs font-mono text-[#6B7178]">
               <li>
-                <span className="text-[#F2EFE9]">Mon – Fri:</span> 5:00 AM – 11:00 PM
+                <span className="text-[#F2EFE9]">Mon – Sat:</span> 6:00 AM – 10:00 PM
               </li>
               <li>
-                <span className="text-[#F2EFE9]">Saturday:</span> 6:00 AM – 9:00 PM
-              </li>
-              <li>
-                <span className="text-[#F2EFE9]">Sunday:</span> 7:00 AM – 8:00 PM
+                <span className="text-[#F2EFE9]">Sunday:</span> 7:00 AM – 9:00 PM
               </li>
               <li className="pt-2 text-[10px] text-[#9DA3AC]">
-                RFID Keyless 24/7 Member Access Available (Pro & Elite)
+                Opens at 6 AM daily • Last entry 30 min before close
               </li>
             </ul>
           </div>
@@ -161,7 +158,7 @@ export function Footer() {
         {/* Bottom Bar */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] font-mono text-[#6B7178]">
           <div>
-            © 2026 Forge Fitness Co. All Rights Reserved. Independent Strength Facility, India.
+            © 2026 One Country Fitness. All Rights Reserved. Vasundhara, Ghaziabad, UP.
           </div>
           <div className="flex items-center gap-4">
             <a href="#" className="hover:text-[#F2EFE9] transition-colors">

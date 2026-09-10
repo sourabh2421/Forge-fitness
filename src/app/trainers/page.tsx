@@ -3,9 +3,9 @@ import { Trainers } from "@/components/Trainers";
 import { SectionCTA } from "@/components/SectionCTA";
 
 export const metadata: Metadata = {
-  title: "Coaching Staff & Pedigree | Forge Fitness Co.",
+  title: "Our Trainers & Coaches | One Country Fitness",
   description:
-    "Meet the elite strength coaches at Forge Fitness Co. Holding CSCS, Sports Science degrees, and competitive national powerlifting & weightlifting records in India.",
+    "Meet the knowledgeable, supportive trainers at One Country Fitness, Vasundhara Ghaziabad. Expert guidance on form, technique, and personalised fitness goals.",
 };
 
 export default function TrainersPage() {

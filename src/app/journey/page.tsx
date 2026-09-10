@@ -3,9 +3,9 @@ import { JourneyTimeline } from "@/components/JourneyTimeline";
 import { SectionCTA } from "@/components/SectionCTA";
 
 export const metadata: Metadata = {
-  title: "Our Journey | Forge Fitness Co.",
+  title: "Our Journey | One Country Fitness, Vasundhara",
   description:
-    "Explore the 8-year evolution of Forge Fitness Co. From a 600 sq ft hardware store garage in 2016 to an 8,000 sq ft industrial strength facility.",
+    "Learn the story of One Country Fitness — how we built a premium fitness community in Vasundhara, Ghaziabad with modern equipment, expert trainers, and a motivating atmosphere.",
 };
 
 export default function JourneyPage() {

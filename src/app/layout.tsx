@@ -31,23 +31,23 @@ const spaceMono = Space_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Forge Fitness Co. | Strength Is Built, Not Born",
+  title: "One Country Fitness | वन कंट्री फिटनेस — Vasundhara, Ghaziabad",
   description:
-    "An industrial strength training facility forged in iron and chalk. Elite strength coaching, functional group classes, Olympic lifting, and performance conditioning in our 8,000 sq ft facility.",
+    "One Country Fitness (वन कंट्री फिटनेस) — a premium gym in Vasundhara, Ghaziabad offering modern equipment, group classes (Yoga, Zumba, Bhangra), dietician support, and expert trainers. Rated 4.8★ on Google.",
   keywords: [
-    "Forge Fitness Co",
-    "Strength Training",
-    "Powerlifting Gym",
-    "Olympic Weightlifting",
-    "HIIT & Conditioning",
-    "Personal Coaching",
-    "Industrial Gym India",
+    "One Country Fitness",
+    "Gym in Vasundhara",
+    "Gym in Ghaziabad",
+    "Fitness Center Ghaziabad",
+    "Yoga Zumba Bhangra Classes",
+    "Personal Training Vasundhara",
+    "वन कंट्री फिटनेस",
   ],
-  authors: [{ name: "Forge Fitness Co." }],
+  authors: [{ name: "One Country Fitness" }],
   openGraph: {
-    title: "Forge Fitness Co. | Strength Is Built, Not Born",
+    title: "One Country Fitness | Vasundhara, Ghaziabad — 4.8★ Rated",
     description:
-      "Heavy iron, calibrated plates, and coaches who lift alongside you. Claim your 3-day complimentary pass today.",
+      "Modern equipment, energetic group classes, and knowledgeable trainers in the heart of Vasundhara. Try us free — no commitment required.",
     type: "website",
   },
 };

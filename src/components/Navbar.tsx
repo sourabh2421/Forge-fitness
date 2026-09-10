@@ -51,10 +51,10 @@ export function Navbar() {
           </div>
           <div>
             <span className="font-display font-black text-2xl sm:text-[26px] tracking-wider text-[#F2EFE9] block leading-none">
-              FORGE <span className="text-[#FF5A1F]">FITNESS</span> CO.
+              ONE <span className="text-[#FF5A1F]">COUNTRY</span> FITNESS
             </span>
             <span className="font-mono text-[9px] uppercase tracking-widest text-[#6B7178] block mt-1">
-              EST. 2016 • IRON & CHALK
+              VASUNDHARA • GHAZIABAD
             </span>
           </div>
         </Link>
@@ -91,7 +91,7 @@ export function Navbar() {
         <div className="hidden xl:flex items-center gap-4 lg:gap-5 flex-shrink-0">
           <div className="hidden 2xl:flex items-center gap-2 px-3 py-1.5 bg-[#1D2025] border border-[#2D3139] rounded-[2px] text-[11px] font-mono text-[#9DA3AC]">
             <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-            <span>OPEN • 5:00 AM – 11:00 PM</span>
+            <span>OPEN • 6:00 AM – 10:00 PM</span>
           </div>
 
           <button
@@ -147,7 +147,7 @@ export function Navbar() {
         <div className="xl:hidden bg-[#16181C] border-b border-[#2D3139] px-6 sm:px-10 pt-5 pb-7 mt-3 space-y-4 animate-in slide-in-from-top-4 duration-200 shadow-2xl">
           <div className="flex items-center gap-2 px-3.5 py-2 bg-[#1D2025] border border-[#2D3139] rounded-[2px] text-xs font-mono text-[#9DA3AC] mb-2">
             <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-            <span>OPEN NOW • 5:00 AM – 11:00 PM</span>
+            <span>OPEN NOW • 6:00 AM – 10:00 PM</span>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
             {navLinks.map((link) => {

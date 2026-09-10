@@ -53,7 +53,7 @@ export function Programs({ isTeaser = false }: ProgramsProps) {
     },
     {
       id: "forged-hiit-conditioning",
-      title: "Forged Conditioning (HIIT)",
+      title: "High-Intensity Conditioning (HIIT)",
       category: "HIGH-OUTPUT ENGINE",
       iconName: "Flame",
       imageUrl: "https://images.unsplash.com/photo-1549060279-7e168fcee0c2?q=80&w=1200&auto=format&fit=crop",

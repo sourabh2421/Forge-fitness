@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { ContactSection } from "@/components/ContactSection";
 
 export const metadata: Metadata = {
-  title: "Facility Location & Contact | Forge Fitness Co.",
+  title: "Location & Contact | One Country Fitness, Vasundhara",
   description:
-    "Visit our 8,000 sq ft industrial facility. Open 5:00 AM – 11:00 PM with 40 dedicated on-site parking stalls. Direct coach inquiry and tour booking.",
+    "Visit One Country Fitness at C2, 1st & 2nd Floor, Sector 14A, Block A, Vasundhara, Ghaziabad 201012. Open from 6 AM daily. Call us: 099588 81636.",
 };
 
 export default function ContactPage() {

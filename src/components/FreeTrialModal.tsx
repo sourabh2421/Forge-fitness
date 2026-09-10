@@ -28,7 +28,7 @@ export function FreeTrialModal() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    const generatedId = `FORGE-IN-${Math.floor(100000 + Math.random() * 900000)}`;
+    const generatedId = `OCF-IN-${Math.floor(100000 + Math.random() * 900000)}`;
     setPassId(generatedId);
     setIsSubmitted(true);
   };
@@ -207,7 +207,7 @@ export function FreeTrialModal() {
               <div className="steel-card p-6 rounded-[2px] border-2 border-[#FF5A1F] text-left relative overflow-hidden bg-gradient-to-br from-[#22252B] to-[#16181C]">
                 <div className="flex items-center justify-between pb-3 mb-4 border-b border-[#2D3139]">
                   <div className="font-display font-black text-xl text-[#F2EFE9] tracking-wider">
-                    FORGE FITNESS CO. <span className="text-[#FF5A1F]">PASS</span>
+                    ONE COUNTRY <span className="text-[#FF5A1F]">FITNESS PASS</span>
                   </div>
                   <span className="font-mono text-xs text-[#22C55E] bg-[#16181C] px-2 py-0.5 rounded border border-[#22C55E]/40 font-bold">
                     ACTIVE 72 HRS
@@ -225,11 +225,11 @@ export function FreeTrialModal() {
                   </div>
                   <div>
                     <span className="text-[#6B7178] block">FACILITY:</span>
-                    <span className="text-[#F2EFE9]">8,000 SQ FT GURUGRAM HQ</span>
+                    <span className="text-[#F2EFE9]">VASUNDHARA, GHAZIABAD</span>
                   </div>
                   <div>
                     <span className="text-[#6B7178] block">HOURS:</span>
-                    <span className="text-[#F2EFE9]">5:00 AM – 11:00 PM</span>
+                    <span className="text-[#F2EFE9]">6:00 AM – 10:00 PM</span>
                   </div>
                 </div>
 

@@ -41,7 +41,7 @@ export function ContactSection() {
               </h2>
 
               <p className="font-body text-sm sm:text-base text-[#B8B2A7] leading-relaxed">
-                Experience calibrated Eleiko plates, Texas power bars, specialized conditioning rigs, and coach-led group classes. No high-pressure sales pitch. Just honest training.
+                Experience group classes (Yoga, Zumba, Bhangra), modern free weights, cardio machines, and knowledgeable trainers. No high-pressure sales pitch. Just honest fitness.
               </p>
             </div>
 
@@ -75,10 +75,10 @@ export function ContactSection() {
               </div>
 
               <h3 className="font-display font-black text-3xl sm:text-4xl uppercase tracking-tight text-[#F2EFE9]">
-                VISIT THE FORGE
+                VISIT ONE COUNTRY FITNESS
               </h3>
               <p className="font-body text-sm text-[#9DA3AC] mt-1">
-                Located in the Udyog Vihar Industrial Belt with 40 dedicated on-site athlete parking stalls.
+                Located in Sector 14, Vasundhara, Ghaziabad. Convenient access from major areas of Vasundhara and the NCR.
               </p>
             </div>
 
@@ -91,16 +91,12 @@ export function ContactSection() {
                 </div>
                 <div className="font-mono text-xs text-[#F2EFE9] space-y-1.5">
                   <div className="flex justify-between">
-                    <span className="text-[#9DA3AC]">Mon – Fri:</span>
-                    <span>5:00 AM – 11:00 PM</span>
-                  </div>
-                  <div className="flex justify-between">
-                    <span className="text-[#9DA3AC]">Saturday:</span>
-                    <span>6:00 AM – 9:00 PM</span>
+                    <span className="text-[#9DA3AC]">Mon – Sat:</span>
+                    <span>6:00 AM – 10:00 PM</span>
                   </div>
                   <div className="flex justify-between">
                     <span className="text-[#9DA3AC]">Sunday:</span>
-                    <span>7:00 AM – 8:00 PM</span>
+                    <span>7:00 AM – 9:00 PM</span>
                   </div>
                 </div>
               </div>
@@ -111,9 +107,10 @@ export function ContactSection() {
                   <span>ADDRESS & CONTACT</span>
                 </div>
                 <div className="font-mono text-xs text-[#F2EFE9] space-y-1">
-                  <p className="text-[#F2EFE9]">Plot 48, Steel Forge Estate</p>
-                  <p className="text-[#9DA3AC]">Sector 18, Udyog Vihar, Gurugram</p>
-                  <p className="text-[#FF5A1F] pt-1 font-bold">+91 98112 34567</p>
+                  <p className="text-[#F2EFE9]">C2, 1st & 2nd Floor, Sector 14A</p>
+                  <p className="text-[#9DA3AC]">Block A, Sector 14, Vasundhara</p>
+                  <p className="text-[#9DA3AC]">Ghaziabad, Uttar Pradesh 201012</p>
+                  <p className="text-[#FF5A1F] pt-1 font-bold">099588 81636</p>
                 </div>
               </div>
             </div>
@@ -130,8 +127,8 @@ export function ContactSection() {
                 </div>
 
                 <div className="absolute bottom-4 left-4 bg-black/80 backdrop-blur-md px-3 py-2 border border-[#2D3139] rounded-[2px] text-[11px] font-mono">
-                  <span className="text-[#FF5A1F] font-bold block">FORGE HQ • GURUGRAM NCR</span>
-                  <span className="text-[#9DA3AC]">28.4595° N, 77.0266° E (INDUSTRIAL BELT)</span>
+                  <span className="text-[#FF5A1F] font-bold block">ONE COUNTRY FITNESS • VASUNDHARA</span>
+                  <span className="text-[#9DA3AC]">C2, Sector 14A, Block A, Ghaziabad 201012</span>
                 </div>
 
                 <a
@@ -261,7 +258,7 @@ export function ContactSection() {
                   MESSAGE DISPATCHED
                 </h4>
                 <p className="font-body text-sm text-[#9DA3AC] max-w-sm mx-auto">
-                  Thank you, <span className="text-[#F2EFE9] font-semibold">{contactForm.name}</span>. Coach Vikram or a senior coach will reach out to you via WhatsApp / email within 4 hours.
+                  Thank you, <span className="text-[#F2EFE9] font-semibold">{contactForm.name}</span>. Our team will reach out to you via WhatsApp or phone within a few hours.
                 </p>
                 <button
                   onClick={() => setSubmitted(false)}

@@ -3,9 +3,9 @@ import { Testimonials } from "@/components/Testimonials";
 import { SectionCTA } from "@/components/SectionCTA";
 
 export const metadata: Metadata = {
-  title: "Lifter Stories & Testimonials | Forge Fitness Co.",
+  title: "Member Stories & Testimonials | One Country Fitness",
   description:
-    "Real stories, verified PR achievements, and transformational journeys from the members who train daily on the platforms of Forge Fitness Co.",
+    "Real stories from members of One Country Fitness, Vasundhara Ghaziabad. Hear what our community has to say about our equipment, group classes, trainers, and the atmosphere.",
 };
 
 export default function TestimonialsPage() {

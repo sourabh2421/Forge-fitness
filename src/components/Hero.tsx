@@ -26,9 +26,9 @@ export function Hero() {
     ).matches;
 
     if (prefersReducedMotion) {
-      if (counter1Ref.current) counter1Ref.current.innerText = "12,000+";
-      if (counter2Ref.current) counter2Ref.current.innerText = "8";
-      if (counter3Ref.current) counter3Ref.current.innerText = "40+";
+      if (counter1Ref.current) counter1Ref.current.innerText = "4.8★";
+      if (counter2Ref.current) counter2Ref.current.innerText = "608";
+      if (counter3Ref.current) counter3Ref.current.innerText = "20+";
       if (counter4Ref.current) counter4Ref.current.innerText = "95%";
       return;
     }
@@ -97,9 +97,9 @@ export function Hero() {
         });
       };
 
-      countUp(counter1Ref.current, 12000, "+");
-      countUp(counter2Ref.current, 8, "");
-      countUp(counter3Ref.current, 40, "+");
+      countUp(counter1Ref.current, 4.8, "★");
+      countUp(counter2Ref.current, 608, "");
+      countUp(counter3Ref.current, 20, "+");
       countUp(counter4Ref.current, 95, "%");
     }, containerRef);
 
@@ -115,7 +115,7 @@ export function Hero() {
       <div className="absolute inset-0 z-0">
         <Image
           src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=2000&auto=format&fit=crop"
-          alt="Forge Fitness Co. Industrial Strength Training Gym"
+          alt="One Country Fitness Gym — Vasundhara, Ghaziabad"
           fill
           priority
           sizes="100vw"
@@ -139,11 +139,11 @@ export function Hero() {
           <div className="hero-badge inline-flex items-center gap-2.5 px-3.5 py-1.5 bg-[#22252B]/90 backdrop-blur-sm border border-[#373C44] rounded-[2px]">
             <Flame className="w-4 h-4 text-[#FF5A1F] animate-pulse" />
             <span className="font-mono text-xs uppercase tracking-widest text-[#F2EFE9] font-bold">
-              8,000 SQ FT INDUSTRIAL FACILITY
+              PREMIUM GYM IN VASUNDHARA
             </span>
             <span className="w-1 h-1 bg-[#6B7178] rounded-full" />
             <span className="font-mono text-[11px] text-[#9DA3AC]">
-              GURUGRAM NCR
+              GHAZIABAD, UP
             </span>
           </div>
 
@@ -179,9 +179,9 @@ export function Hero() {
           ref={subheadRef}
           className="font-body text-base sm:text-lg md:text-xl text-[#B8B2A7] max-w-2xl font-normal leading-relaxed mb-12"
         >
-          Heavy iron, calibrated plates, and coaches who lift alongside you. No
-          gimmicks, no corporate fluff — just structured progressive overload,
-          functional conditioning, and an unbreakable community.
+          Modern equipment, group classes (Yoga, Zumba, Bhangra), and trainers
+          who genuinely invest in your progress. Clean facilities, a motivating
+          atmosphere, and dietician support — all in the heart of Vasundhara.
         </p>
 
         {/* CTAs */}
@@ -217,27 +217,27 @@ export function Hero() {
           className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 pt-8 border-t border-[#2D3139]"
         >
           <div className="steel-card p-5 sm:p-6 rounded-[2px] relative group hover:border-[#FF5A1F] transition-colors">
-            <div className="font-mono text-3xl sm:text-4xl lg:text-5xl font-bold text-[#F2EFE9] tracking-tight mb-1 flex items-baseline gap-1">
-              <span ref={counter1Ref}>0</span>
+            <div className="font-mono text-3xl sm:text-4xl lg:text-5xl font-bold text-[#FF5A1F] tracking-tight mb-1 flex items-baseline gap-1">
+              <span ref={counter1Ref}>4.8★</span>
             </div>
             <div className="font-mono text-xs text-[#9DA3AC] uppercase tracking-wider font-semibold">
-              Members Trained
+              Google Rating
             </div>
             <div className="text-[11px] text-[#6B7178] mt-1">
-              Since inception in 2016
+              608 verified reviews
             </div>
           </div>
 
           <div className="steel-card p-5 sm:p-6 rounded-[2px] relative group hover:border-[#FF5A1F] transition-colors">
-            <div className="font-mono text-3xl sm:text-4xl lg:text-5xl font-bold text-[#FF5A1F] tracking-tight mb-1 flex items-baseline gap-1">
+            <div className="font-mono text-3xl sm:text-4xl lg:text-5xl font-bold text-[#F2EFE9] tracking-tight mb-1 flex items-baseline gap-1">
               <span ref={counter2Ref}>0</span>
-              <span className="text-base text-[#F2EFE9] font-normal">YRS</span>
+              <span className="text-base text-[#F2EFE9] font-normal">REVIEWS</span>
             </div>
             <div className="font-mono text-xs text-[#9DA3AC] uppercase tracking-wider font-semibold">
-              Years Strong
+              Google Reviews
             </div>
             <div className="text-[11px] text-[#6B7178] mt-1">
-              Independent & Coach-Owned
+              Trusted by the community
             </div>
           </div>
 
@@ -249,7 +249,7 @@ export function Hero() {
               Weekly Classes
             </div>
             <div className="text-[11px] text-[#6B7178] mt-1">
-              Strength, HIIT & Engine
+              Yoga, Zumba, Bhangra &amp; more
             </div>
           </div>
 
@@ -261,7 +261,7 @@ export function Hero() {
               Member Retention
             </div>
             <div className="text-[11px] text-[#6B7178] mt-1">
-              Industry avg is under 55%
+              Members keep coming back
             </div>
           </div>
         </div>
@@ -269,7 +269,7 @@ export function Hero() {
 
       {/* Bottom prompt link to Journey */}
       <div className="max-w-7xl mx-auto px-4 w-full flex justify-between items-center text-xs font-mono text-[#6B7178] pt-8 relative z-10">
-        <span className="hidden sm:inline">FACILITY HEADQUARTERS • 8,000 SQ FT</span>
+        <span className="hidden sm:inline">C2, SECTOR 14, VASUNDHARA, GHAZIABAD</span>
         <Link
           href="/journey"
           className="flex items-center gap-1.5 hover:text-[#FF5A1F] transition-colors mx-auto sm:mx-0"

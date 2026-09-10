@@ -109,8 +109,8 @@ export function StickyTrialCTA() {
 
         {/* Secondary ghost: Call */}
         <a
-          href="tel:+911141234567"
-          aria-label="Call Forge Fitness Co."
+          href="tel:+919958881636"
+          aria-label="Call One Country Fitness"
           className="
             flex items-center gap-2
             bg-[#1D2025]/90 hover:bg-[#22252B]
@@ -173,8 +173,8 @@ export function StickyTrialCTA() {
 
           {/* Secondary: WhatsApp / Call icon button */}
           <a
-            href="tel:+911141234567"
-            aria-label="Call Forge Fitness"
+            href="tel:+919958881636"
+            aria-label="Call One Country Fitness"
             className="
               flex items-center justify-center
               min-h-[52px] w-14 flex-shrink-0 rounded-[2px]

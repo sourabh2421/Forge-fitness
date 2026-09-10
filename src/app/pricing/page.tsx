@@ -4,9 +4,9 @@ import { CurrentOffers } from "@/components/CurrentOffers";
 import { SectionCTA } from "@/components/SectionCTA";
 
 export const metadata: Metadata = {
-  title: "Membership Pricing & Offers | Forge Fitness Co.",
+  title: "Membership Pricing & Offers | One Country Fitness",
   description:
-    "Transparent Indian pricing in ₹ (INR) for Basic, Pro, and Elite tiers. No hidden initiation fees, 14-day money-back guarantee, and seasonal membership discounts.",
+    "Transparent membership pricing for One Country Fitness, Vasundhara. From ₹1,250/month starter access to premium plans with group classes and dietician support. No hidden fees.",
 };
 
 export default function PricingPage() {

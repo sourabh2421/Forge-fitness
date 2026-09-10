@@ -3,9 +3,9 @@ import { Programs } from "@/components/Programs";
 import { SectionCTA } from "@/components/SectionCTA";
 
 export const metadata: Metadata = {
-  title: "Programs & Classes | Forge Fitness Co.",
+  title: "Programs & Classes | One Country Fitness",
   description:
-    "Explore our 6 periodized training disciplines: Heavy Iron Powerlifting, Forged Conditioning (HIIT), Tactical Ergs, 1-on-1 Coaching, Joint Mobility, and Performance Nutrition.",
+    "Explore group classes at One Country Fitness, Vasundhara: Yoga, Zumba, Bhangra, Functional Training, and more. Expert trainers, energising atmosphere, modern facilities.",
 };
 
 export default function ProgramsPage() {

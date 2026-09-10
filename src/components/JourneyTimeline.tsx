@@ -83,7 +83,7 @@ const milestones = [
       description:
         "We are still 100% independent and coach-owned. Every trainer on our floor trains in the same facility, chalks their hands on the same knurling, and holds you to the highest standard.",
       weightLoaded: "220+ KG (MAX LOAD)",
-      tag: "THE FORGE WAY",
+      tag: "THE OCF WAY",
     },
   ];
 
@@ -220,7 +220,7 @@ export function JourneyTimeline() {
             {/* Knurled Center Bar Shaft (20KG standard) */}
             <div className="w-24 sm:w-48 md:w-64 h-3.5 bg-gradient-to-r from-[#4F555F] via-[#7B8391] to-[#4F555F] relative flex items-center justify-center flex-shrink-0 border-y border-[#2D3139]">
               <div className="text-[9px] font-mono tracking-widest text-black/80 uppercase font-black">
-                FORGE STEEL • 20 KG BAR
+                OCF STEEL • 20 KG BAR
               </div>
             </div>
 

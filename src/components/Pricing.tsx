@@ -40,59 +40,59 @@ export function Pricing() {
 
   const tiers = [
     {
-      name: "BASIC",
-      tagline: "Unrestricted Open Floor Access",
-      monthlyPrice: 1999,
-      annualPrice: 1599,
+      name: "STARTER",
+      tagline: "Full Gym Access at an Unbeatable Price",
+      monthlyPrice: 1250,
+      annualPrice: 999,
       isPopular: false,
       description:
-        "For autonomous lifters who know their programming and demand Olympic-grade iron and competition racks.",
+        "Our special introductory offer — get complete access to modern equipment and a motivating, well-maintained facility at just ₹1,250/month.",
       features: [
-        "Full 8,000 sq ft industrial floor access (5 AM – 11 PM)",
-        "Eleiko competition bars (20 KG), calibrated steel & bumper plates",
-        "Rogue power cages, deadlift platforms & monolifts",
-        "Locker rooms, infrared sauna & recovery cold plunge",
-        "1 Complimentary coach-led class per month",
-        "Keyless mobile RFID 24/7 entry pass",
+        "Full access to free weights and cardio machines",
+        "Clean, well-maintained facility with energising atmosphere",
+        "Access to all cardio and strength equipment",
+        "Locker room facilities",
+        "1 free group class trial (Yoga, Zumba, or Bhangra)",
+        "Knowledgeable floor staff always on hand",
       ],
-      ctaText: "Join Basic",
+      ctaText: "Join at ₹1,250",
     },
     {
-      name: "PRO",
-      tagline: "Unlimited Classes & Periodized Coaching",
-      monthlyPrice: 3499,
-      annualPrice: 2799,
+      name: "PREMIUM",
+      tagline: "Unlimited Classes & Dietician Support",
+      monthlyPrice: 2499,
+      annualPrice: 1999,
       isPopular: true,
       popularBadge: "MOST POPULAR",
       description:
-        "Our flagship membership. Complete class immersion, structured strength blocks, and monthly coach check-in.",
+        "Our flagship membership. Full gym access plus unlimited group classes and in-house dietician support to fuel your transformation.",
       features: [
-        "Everything in Basic membership",
-        "UNLIMITED Strength, HIIT, Conditioning & Engine classes",
-        "1 Private 1-on-1 Personal Training session per month",
-        "InBody 570 monthly body composition scan",
-        "Advanced barbell video form critiques via coach app",
-        "15% Discount on Forge apparel & recovery supplements",
-        "2 Free guest passes each month",
+        "Everything in Starter membership",
+        "UNLIMITED group classes — Yoga, Zumba, Bhangra & Functional Training",
+        "1 Dietician consultation per month (personalised nutrition plan)",
+        "Trainer-guided session once a month",
+        "Priority class bookings",
+        "Access to all new class formats as they launch",
+        "2 Free guest passes per month",
       ],
-      ctaText: "Claim Pro Membership",
+      ctaText: "Claim Premium Membership",
     },
     {
       name: "ELITE",
-      tagline: "Bespoke Coaching & Complete Athlete Care",
-      monthlyPrice: 5499,
-      annualPrice: 4399,
+      tagline: "Personal Training & Complete Athlete Care",
+      monthlyPrice: 3999,
+      annualPrice: 3199,
       isPopular: false,
       description:
-        "Comprehensive athletic performance management with weekly 1-on-1 coaching, personalized macros, and VIP privileges.",
+        "Complete fitness management with dedicated personal training, weekly dietician check-ins, and priority access to everything One Country Fitness offers.",
       features: [
-        "Everything in Pro membership",
-        "WEEKLY 1-on-1 private coaching sessions (4x / month)",
-        "Complete custom nutrition & macronutrient periodization",
-        "Priority reservation for limited-capacity workshops & clinics",
-        "Custom locker with laundry service & private recovery bay",
-        "Direct 24/7 Slack access to your designated head coach",
-        "Unlimited guest passes for lifting partners",
+        "Everything in Premium membership",
+        "4 dedicated personal training sessions per month",
+        "Weekly dietician check-in & nutrition tracking",
+        "Custom workout plan designed by your personal trainer",
+        "Priority locker & reserved equipment access during peak hours",
+        "Direct WhatsApp access to your assigned trainer",
+        "Unlimited guest passes for workout partners",
       ],
       ctaText: "Apply For Elite",
     },
@@ -253,10 +253,10 @@ export function Pricing() {
             <Shield className="w-7 h-7 text-[#FF5A1F] flex-shrink-0" />
             <div>
               <div className="font-mono text-xs uppercase tracking-wider font-bold text-[#F2EFE9]">
-                14-DAY FULL REFUND IRONCLAD GUARANTEE
+                14-DAY FULL REFUND SATISFACTION GUARANTEE
               </div>
               <div className="font-body text-xs text-[#9DA3AC] mt-0.5">
-                If Forge does not exceed your training expectations in the first two weeks, we will refund 100% of your membership fee.
+                If One Country Fitness does not exceed your fitness expectations in the first two weeks, we will refund 100% of your membership fee.
               </div>
             </div>
           </div>
