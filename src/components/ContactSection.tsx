@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { MapPin, Clock, Navigation, CheckCircle2, ArrowRight, ShieldCheck } from "lucide-react";
 import { useTrialModal } from "@/context/TrialModalContext";
+import { siteConfig, whatsappLink } from "@/lib/site-config";
 
 export function ContactSection() {
   const { openModal } = useTrialModal();
@@ -14,9 +15,25 @@ export function ContactSection() {
     message: "",
   });
   const [submitted, setSubmitted] = useState(false);
+  const [whatsappUrl, setWhatsappUrl] = useState("");
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    // No backend/email is configured, so the inquiry is handed to the
+    // gym over WhatsApp: open a pre-filled chat the visitor sends.
+    const url = whatsappLink(
+      [
+        `Hi One Country Fitness! ${contactForm.subject}.`,
+        "",
+        `Name: ${contactForm.name}`,
+        `Phone: ${contactForm.phone}`,
+        `Email: ${contactForm.email}`,
+        "",
+        contactForm.message,
+      ].join("\n")
+    );
+    setWhatsappUrl(url);
+    window.open(url, "_blank", "noopener,noreferrer");
     setSubmitted(true);
   };
 
@@ -110,7 +127,7 @@ export function ContactSection() {
                   <p className="text-[#F2EFE9]">C2, 1st & 2nd Floor, Sector 14A</p>
                   <p className="text-[#9DA3AC]">Block A, Sector 14, Vasundhara</p>
                   <p className="text-[#9DA3AC]">Ghaziabad, Uttar Pradesh 201012</p>
-                  <p className="text-[#FF5A1F] pt-1 font-bold">099588 81636</p>
+                  <p className="text-[#FF5A1F] pt-1 font-bold">{siteConfig.phoneDisplay}</p>
                 </div>
               </div>
             </div>
@@ -132,7 +149,7 @@ export function ContactSection() {
                 </div>
 
                 <a
-                  href="https://maps.google.com"
+                  href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`One Country Fitness, ${siteConfig.address}`)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="absolute top-4 right-4 bg-[#22252B] hover:bg-[#2A2D33] text-[#F2EFE9] text-[11px] font-mono px-3 py-1.5 border border-[#373C44] rounded-[2px] flex items-center gap-1.5 transition-colors"
@@ -246,8 +263,12 @@ export function ContactSection() {
                   type="submit"
                   className="w-full py-4 bg-[#FF5A1F] hover:bg-[#E04812] text-white font-mono text-xs uppercase tracking-wider font-bold rounded-[2px] transition-all shadow-[0_0_20px_-3px_rgba(255,90,31,0.5)] cursor-pointer"
                 >
-                  Submit Inquiry to Head Coach
+                  Send Inquiry via WhatsApp
                 </button>
+                <p className="text-center font-mono text-[11px] text-[#6B7178]">
+                  Opens WhatsApp with your inquiry pre-filled — press Send
+                  there so the gym receives it.
+                </p>
               </form>
             ) : (
               <div className="text-center py-12 space-y-4">
@@ -255,11 +276,21 @@ export function ContactSection() {
                   <CheckCircle2 className="w-6 h-6 text-[#FF5A1F]" />
                 </div>
                 <h4 className="font-display font-bold text-2xl text-[#F2EFE9] uppercase">
-                  MESSAGE DISPATCHED
+                  ALMOST THERE
                 </h4>
                 <p className="font-body text-sm text-[#9DA3AC] max-w-sm mx-auto">
-                  Thank you, <span className="text-[#F2EFE9] font-semibold">{contactForm.name}</span>. Our team will reach out to you via WhatsApp or phone within a few hours.
+                  Thank you, <span className="text-[#F2EFE9] font-semibold">{contactForm.name}</span>. WhatsApp should have opened with your inquiry pre-filled — press Send there so the gym receives it, and they can reply on WhatsApp or phone.
                 </p>
+                {whatsappUrl && (
+                  <a
+                    href={whatsappUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="block text-xs font-mono text-[#FF5A1F] underline pt-2"
+                  >
+                    WhatsApp didn&apos;t open? Tap here to send your inquiry
+                  </a>
+                )}
                 <button
                   onClick={() => setSubmitted(false)}
                   className="text-xs font-mono text-[#FF5A1F] underline pt-2"

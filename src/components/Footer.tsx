@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { Flame, ArrowUp } from "lucide-react";
+import { Flame, ArrowUp, MessageCircle, PhoneCall } from "lucide-react";
+import { siteConfig, telHref, whatsappLink } from "@/lib/site-config";
 
 export function Footer() {
   const scrollToTop = () => {
@@ -104,44 +105,25 @@ export function Footer() {
             <h4 className="font-mono text-xs uppercase tracking-wider text-[#F2EFE9] font-bold mb-4">
               COMMUNITY
             </h4>
-            <div className="flex items-center gap-3 mb-6">
-              {/* Instagram SVG */}
+            {/* No real social profile URLs exist in this repo, so link
+                to the gym's published phone/WhatsApp instead of generic
+                social homepages. Add profiles here once URLs are known. */}
+            <div className="flex flex-col items-start gap-3 mb-6">
               <a
-                href="https://instagram.com"
+                href={whatsappLink("Hi One Country Fitness! I have a question about membership.")}
                 target="_blank"
-                rel="noreferrer"
-                className="w-8 h-8 bg-[#1D2025] hover:bg-[#FF5A1F] hover:text-white text-[#9DA3AC] border border-[#2D3139] rounded-[2px] flex items-center justify-center transition-colors"
-                aria-label="Instagram"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 text-xs font-mono text-[#9DA3AC] hover:text-[#FF5A1F] px-3 py-2 bg-[#16181C] border border-[#2D3139] hover:border-[#FF5A1F] rounded-[2px] transition-colors"
               >
-                <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
-                </svg>
+                <MessageCircle className="w-3.5 h-3.5 text-[#FF5A1F]" />
+                <span>WHATSAPP US</span>
               </a>
-
-              {/* YouTube SVG */}
               <a
-                href="https://youtube.com"
-                target="_blank"
-                rel="noreferrer"
-                className="w-8 h-8 bg-[#1D2025] hover:bg-[#FF5A1F] hover:text-white text-[#9DA3AC] border border-[#2D3139] rounded-[2px] flex items-center justify-center transition-colors"
-                aria-label="YouTube"
+                href={telHref}
+                className="flex items-center gap-2 text-xs font-mono text-[#9DA3AC] hover:text-[#FF5A1F] px-3 py-2 bg-[#16181C] border border-[#2D3139] hover:border-[#FF5A1F] rounded-[2px] transition-colors"
               >
-                <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                  <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
-                </svg>
-              </a>
-
-              {/* X / Twitter SVG */}
-              <a
-                href="https://x.com"
-                target="_blank"
-                rel="noreferrer"
-                className="w-8 h-8 bg-[#1D2025] hover:bg-[#FF5A1F] hover:text-white text-[#9DA3AC] border border-[#2D3139] rounded-[2px] flex items-center justify-center transition-colors"
-                aria-label="X"
-              >
-                <svg className="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
-                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
-                </svg>
+                <PhoneCall className="w-3.5 h-3.5 text-[#FF5A1F]" />
+                <span>CALL {siteConfig.phoneDisplay}</span>
               </a>
             </div>
 
@@ -159,19 +141,6 @@ export function Footer() {
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] font-mono text-[#6B7178]">
           <div>
             © 2026 One Country Fitness. All Rights Reserved. Vasundhara, Ghaziabad, UP.
-          </div>
-          <div className="flex items-center gap-4">
-            <a href="#" className="hover:text-[#F2EFE9] transition-colors">
-              Privacy Policy
-            </a>
-            <span>•</span>
-            <a href="#" className="hover:text-[#F2EFE9] transition-colors">
-              Terms of Service
-            </a>
-            <span>•</span>
-            <a href="#" className="hover:text-[#F2EFE9] transition-colors">
-              Gym Etiquette & Platform Safety
-            </a>
           </div>
         </div>
       </div>
