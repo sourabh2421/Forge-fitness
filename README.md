@@ -27,6 +27,16 @@ npm run dev
 
 Open http://localhost:3000 in your browser.
 
+## Environment & Leads
+
+Copy `.env.example` to `.env.local`. `API_NINJAS_KEY` is optional — without
+it the plan-builder falls back to its built-in exercise/food catalog.
+
+The free-trial and contact forms have no backend: they open a pre-filled
+WhatsApp chat to the gym's published number (single source of truth in
+`src/lib/site-config.ts`, overridable via `NEXT_PUBLIC_GYM_WHATSAPP_NUMBER`),
+and the visitor presses Send to deliver the lead.
+
 ## Author
 
 Built by [Sourabh Singh](https://github.com/sourabh2421) — Full Stack Developer helping local businesses get found on Google.

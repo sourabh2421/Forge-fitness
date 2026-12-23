@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 import { X, CheckCircle2, QrCode, ShieldCheck, User, Mail, Phone, ArrowRight } from "lucide-react";
 import { useTrialModal } from "@/context/TrialModalContext";
+import { whatsappLink } from "@/lib/site-config";
 
 export function FreeTrialModal() {
   const { isOpen, closeModal, initialSelection } = useTrialModal();
@@ -17,6 +18,7 @@ export function FreeTrialModal() {
 
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [passId, setPassId] = useState("");
+  const [whatsappUrl, setWhatsappUrl] = useState("");
 
   // Sync interest field when modal is opened with a different selection
   // eslint-disable-next-line react-hooks/set-state-in-effect -- syncing derived state from context prop change
@@ -29,7 +31,23 @@ export function FreeTrialModal() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     const generatedId = `OCF-IN-${Math.floor(100000 + Math.random() * 900000)}`;
+    // No backend/email is configured, so the lead is handed to the gym
+    // over WhatsApp: open a pre-filled chat the visitor presses Send on.
+    const url = whatsappLink(
+      [
+        "Hi One Country Fitness! I'd like to claim the 3-day complimentary pass.",
+        "",
+        `Name: ${formData.name}`,
+        `Phone: ${formData.phone}`,
+        `Email: ${formData.email}`,
+        `Experience: ${formData.experience}`,
+        `Interested in: ${formData.interest}`,
+        `Pass reference: ${generatedId}`,
+      ].join("\n")
+    );
     setPassId(generatedId);
+    setWhatsappUrl(url);
+    window.open(url, "_blank", "noopener,noreferrer");
     setIsSubmitted(true);
   };
 
@@ -182,9 +200,13 @@ export function FreeTrialModal() {
                 type="submit"
                 className="w-full mt-4 flex items-center justify-center gap-2 bg-[#FF5A1F] hover:bg-[#E04812] active:scale-[0.98] text-[#F2EFE9] font-mono text-sm uppercase tracking-wider font-bold py-4 rounded-[2px] border border-[#FF5A1F] shadow-[0_0_20px_-3px_rgba(255,90,31,0.5)] transition-all cursor-pointer"
               >
-                <span>Generate Digital Guest Pass</span>
+                <span>Send via WhatsApp &amp; Get Pass Reference</span>
                 <ArrowRight className="w-4 h-4" />
               </button>
+              <p className="text-center font-mono text-[11px] text-[#6B7178]">
+                Opens WhatsApp with your details pre-filled — press Send there
+                so the gym receives your request.
+              </p>
             </form>
           ) : (
             /* Pass Confirmation */
@@ -198,9 +220,21 @@ export function FreeTrialModal() {
                   YOU&apos;RE ON THE PLATFORM, {formData.name.toUpperCase()}!
                 </h4>
                 <p className="font-body text-sm text-[#B8B2A7] max-w-md mx-auto">
-                  Your 3-day digital guest pass has been generated and sent to{" "}
-                  <span className="text-[#FF5A1F] font-mono">{formData.email}</span>.
+                  WhatsApp should have opened with your details pre-filled —
+                  press <span className="text-[#F2EFE9] font-semibold">Send</span> there
+                  so the gym receives your request. Your pass is confirmed
+                  once the gym replies; quote the reference below.
                 </p>
+                {whatsappUrl && (
+                  <a
+                    href={whatsappUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-block font-mono text-xs text-[#FF5A1F] underline pt-2"
+                  >
+                    WhatsApp didn&apos;t open? Tap here to send your request
+                  </a>
+                )}
               </div>
 
               {/* Digital Pass Badge */}
@@ -210,7 +244,7 @@ export function FreeTrialModal() {
                     ONE COUNTRY <span className="text-[#FF5A1F]">FITNESS PASS</span>
                   </div>
                   <span className="font-mono text-xs text-[#22C55E] bg-[#16181C] px-2 py-0.5 rounded border border-[#22C55E]/40 font-bold">
-                    ACTIVE 72 HRS
+                    PENDING CONFIRMATION
                   </span>
                 </div>
 
@@ -235,7 +269,7 @@ export function FreeTrialModal() {
 
                 <div className="p-3 bg-[#16181C] border border-[#2D3139] rounded flex items-center justify-between">
                   <div className="text-[11px] font-mono text-[#9DA3AC]">
-                    Present this screen at reception check-in.
+                    Show this reference at reception once the gym confirms on WhatsApp.
                   </div>
                   <QrCode className="w-8 h-8 text-[#FF5A1F]" />
                 </div>
